@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>All Links</title>
+<style>
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:50px;
+}
+.btn{
+display:block;
+width:250px;
+margin:15px auto;
+padding:15px;
+background:#00b894;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<h1>🔥 All Links</h1>
+
+<a class="btn" href="https://instagram.com/primeflix26">
+Instagram
+</a>
+
+<a class="btn" href="https://youtube.com/@yagamiicutz">
+YouTube
+</a>
+
+<a class="btn" href="https://drive.google.com/drive/folders/1tqn0m-7sfUfpNxNJHZdbrduQuVFOY-fn?usp=drive_link">
+Preset Here
+</a>
+
+</body>
+</html>
